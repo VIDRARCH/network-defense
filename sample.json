@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "approved",
+    "source": "client",
+    "destination": "app",
+    "protocol": "tcp",
+    "port": 443
+  },
+  {
+    "kind": "observed",
+    "source": "client",
+    "destination": "app",
+    "protocol": "tcp",
+    "port": 443
+  },
+  {
+    "kind": "observed",
+    "source": "guest",
+    "destination": "app",
+    "protocol": "tcp",
+    "port": 443
+  },
+  {
+    "kind": "approved",
+    "source": "batch",
+    "destination": "app",
+    "protocol": "tcp",
+    "port": 8443
+  }
+]

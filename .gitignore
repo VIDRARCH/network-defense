@@ -1,0 +1,13 @@
+*
+!*/
+!*.py
+!*.md
+!sample.json
+!*.ps1
+!*.spl
+!*.kql
+!*.mmd
+!.gitignore
+!.github/**/*.yml
+!*.svg
+__pycache__/
